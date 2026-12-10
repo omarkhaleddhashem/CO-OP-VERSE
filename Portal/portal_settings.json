@@ -1,0 +1,14 @@
+{
+  "lang": 0,
+  "music": 1,
+  "volume": 6,
+  "zoom": 2,
+  "bg": 5,
+  "layout": 0,
+  "card": 1,
+  "sort": 0,
+  "animated": 1,
+  "ui_sounds": 1,
+  "fullscreen": 0,
+  "use_venv": 1
+}

@@ -1,0 +1,17 @@
+{
+  "favorites": [],
+  "plays": {
+    "airhockey": 3,
+    "fireboy": 1,
+    "battleground": 2,
+    "chicken": 1,
+    "stickman": 1
+  },
+  "last": {
+    "airhockey": 1796862120.7069027,
+    "fireboy": 1796853347.9142776,
+    "battleground": 1796862111.6748843,
+    "chicken": 1796853857.2923307,
+    "stickman": 1796853864.7650278
+  }
+}
